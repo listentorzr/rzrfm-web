@@ -4,18 +4,40 @@
 	<head>
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width">
-		<title>RZR FM</title>
+		<title>RZR.FM</title>
 		<link href="style.css" rel="stylesheet" type="text/css" />
 		<script src="script.js"></script>
+
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
 	</head>
 
 	<body>
-		<div name="header">
-			<h1>
-			RZR FM
-			</h1>
+		<ul class="navbar">
+			<li display="block"><img src="media/rzr1.svg" alt="RZR Logo" class="logo-head" href="index.html"></li>
+			<li class="nav-item" ><a display="block" href="index.html" class="wordmark">RZR.FM</a></li>
+			<li display="block" ><a href="https://music.youtube.com" display="block"><img display="block" class="nav-yt-music" src="social-logos/youtube-music.svg" alt="YouTube Music"></a></li>
+			<li display="block" ><a href="https://music.apple.com" display="block"><img display="block" class="nav-apple" src="social-logos/apple-music.svg" alt="Apple Music"></a></li>
+			<li display="block" ><a href="https://spotify.com" display="block"><img display="block" class="nav-spotify" src="social-logos/spotify.svg" alt="Spotify"></a></li>
+			<li display="block" ><a href="https://instagram.com" display="block"><img display="block" class="nav-insta" src="social-logos/instagram.svg" alt="Instagram"></a></li>
+		</ul>
+
+		<div class="hero">
+			<img src="media/nash.jpg" alt="Nashville Skyline" class="hero-image">
+			<img src="media/rzr2.svg" alt="RZR Logo" class="hero-overlay">
+			<p class="hero-text">THE CUTTING EDGE OF MUSIC.</p>
+			<p class="hero-subtext">NO AI INVOLVED.</p>
+			<div class="hero-button">
+				<a class="hero-button-link">SEND US A SONG.</a>
+			</div>
 		</div>
-		<div name="Submission Form">
+
+		<div class="listen">
+			<h2 class="listen-header">LISTEN NOW.</h2>
+		</div>
+
+		<div class="submit">
 			<form action="https://formsubmit.co/25ebe766b7cf2fa200deba38334fae4d" method="POST">
 				<input type="text" name="name" placeholder="Artist Name" required>
 				<br>

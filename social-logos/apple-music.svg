@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="125.716"
+   height="125.716"
+   version="1.1"
+   id="svg5"
+   sodipodi:docname="apple-music.svg"
+   inkscape:version="1.3.2 (091e20e, 2023-11-25, custom)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs5" />
+  <sodipodi:namedview
+     id="namedview5"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:zoom="4.2796934"
+     inkscape:cx="86.104299"
+     inkscape:cy="55.027306"
+     inkscape:window-width="1920"
+     inkscape:window-height="1057"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg5" />
+  <style
+     type="text/css"
+     id="style1">
+		.c0{fill:#343433;}
+	</style>
+  <path
+     class="c0"
+     d="m 95.808002,66.8 c -0.2,-10.2 4.199998,-18.2 13.099998,-23.9 -5,-7.4 -12.399998,-11.6 -22.199998,-12.5 -3.5,-0.3 -7.9,0.5 -13.3,2.5 -5.8,2.2 -9.1,3.3 -9.8,3.3 -1.5,0 -4.5,-0.9 -8.8,-2.8 -4.4,-1.8 -8.1,-2.8 -11.1,-2.8 -5.2,0.1 -10,1.5 -14.4,4.3 -4.4,2.8 -8,6.7 -10.7,11.5 -3.4,6.1 -5.1,13.4 -5.1,21.8 0,7.6 1.2,15.1 3.7,22.7 2.3,7.2 5.3,13.6 9,19 3.2,5 6.1,8.6 8.5,10.8 3.5,3.5 7,5.2 10.7,5 2.3,-0.1 5.4,-1 9.2,-2.7 3.6,-1.6 7.1,-2.4 10.7,-2.4 3.3,0 6.7,0.8 10.3,2.4 4,1.7 7.2,2.5 9.7,2.5 3.7,-0.2 7.2,-1.8 10.4,-4.9 1.1,-1 2.4,-2.4 3.7,-4.2 1.299998,-1.8 2.799998,-3.9 4.399998,-6.3 1.1,-1.8 2.2,-3.6 3.3,-5.7 1.1,-2 2.1,-4.2 3,-6.4 0.4,-0.9 0.8,-1.9 1.1,-2.8 0.3,-1 0.6,-2 1,-3 -3,-1.3 -5.7,-3.2 -8.1,-5.7 -5.499998,-5.2 -8.199998,-11.8 -8.299998,-19.7 z"
+     id="path4"
+     style="fill:#e5f1f3;fill-opacity:1" />
+  <path
+     class="c0"
+     d="m 80.608002,20.2 c 4.3,-5.5 6.4,-11.3 6.4,-17.6 0,-0.4 0,-0.8 0,-1.3 0,-0.5 0,-0.8 -0.1,-1.3 -3,0.2 -6.2,1.1 -9.5,2.9 -3.3,1.8 -6.1,4 -8.3,6.7 -4.4,5.3 -6.5,11 -6.5,17 0,0.4 0,0.8 0,1.2 0,0.4 0,0.8 0.1,1.2 6.7,0.7 12.6,-2.3 17.9,-8.8 z"
+     id="path5"
+     style="fill:#e5f1f3;fill-opacity:1" />
+</svg>
