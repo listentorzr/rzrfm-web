@@ -23,12 +23,12 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#505050"
      inkscape:document-units="mm"
-     inkscape:zoom="1.1390312"
-     inkscape:cx="377.51379"
-     inkscape:cy="377.95276"
+     inkscape:zoom="0.70710678"
+     inkscape:cx="197.9899"
+     inkscape:cy="402.34376"
      inkscape:window-width="1920"
      inkscape:window-height="1057"
-     inkscape:window-x="-8"
+     inkscape:window-x="1912"
      inkscape:window-y="-8"
      inkscape:window-maximized="1"
      inkscape:current-layer="layer1" />
@@ -38,23 +38,20 @@
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
      id="layer1">
-    <rect
-       style="display:none;opacity:1;fill:#1a1a1c;fill-opacity:1;stroke:none;stroke-width:2;stroke-linecap:square;paint-order:markers fill stroke"
-       id="rect1"
-       width="200"
-       height="200"
-       x="0"
-       y="0"
-       inkscape:label="BLACK" />
     <path
        style="display:none;opacity:1;fill:#ba0834;fill-opacity:1;stroke:none;stroke-width:2;stroke-linecap:square;stroke-opacity:1;paint-order:markers fill stroke"
        d="m 190,0 h 10 V 200 H 0 v -10 z"
        id="path4"
        inkscape:label="COLOR" />
     <path
+       id="path5"
+       style="display:none;opacity:1;fill:#1a1a1c;fill-opacity:1;stroke:none;stroke-width:2;stroke-linecap:square;paint-order:markers fill stroke"
+       d="M 0,0 V 189.99977 L 189.99977,0 Z"
+       inkscape:label="BLACK" />
+    <path
        id="path3"
        style="display:inline;opacity:1;fill:#e5f1f3;fill-opacity:1;stroke:none;stroke-width:2;stroke-linecap:square;stroke-opacity:1;paint-order:markers fill stroke"
-       d="M 69.999862,0 53.53575,16.464628 a 5,5 0 0 1 1.463994,3.535185 5,5 0 0 1 -4.999695,5.000211 5,5 0 0 1 -3.5264,-1.473811 L 23.535514,46.464347 a 5,5 0 0 1 1.46451,3.535702 5,5 0 0 1 -5.000211,4.999695 5,5 0 0 1 -3.5264,-1.473295 L 0,69.999862 V 169.99996 L 169.99996,0 Z M 0,200 200,0 H 180 L 0,180 Z"
-       inkscape:label="RAZOR" />
+       inkscape:label="RAZOR"
+       d="m 69.999862,0 -16.464112,16.464628 7.062102,7.062101 a 4.9936581,4.9936581 0 0 1 0,7.062102 4.9936581,4.9936581 0 0 1 -7.062618,0 l -7.061585,-7.062102 -22.938135,22.937618 7.062102,7.062102 a 4.9936581,4.9936581 0 0 1 0,7.062101 4.9936581,4.9936581 0 0 1 -7.062618,0 L 16.473413,53.526449 0,69.999862 V 169.99996 L 169.99996,0 Z M 179.99987,0 0,179.99987 V 200.0002 L 200.0002,0 Z" />
   </g>
 </svg>
