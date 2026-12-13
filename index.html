@@ -10,21 +10,24 @@
 
 		<link rel="preconnect" href="https://fonts.googleapis.com">
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-		<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
+		<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Share+Tech+Mono&display=swap" rel="stylesheet">
 	</head>
 
 	<body>
-		<ul class="navbar">
-			<li display="block"><img src="media/rzr1.svg" alt="RZR Logo" class="logo-head" href="index.html"></li>
-			<li class="nav-item" ><a display="block" href="index.html" class="wordmark">RZR.FM</a></li>
-			<li display="block" ><a href="https://music.youtube.com" display="block"><img display="block" class="nav-yt-music" src="social-logos/youtube-music.svg" alt="YouTube Music"></a></li>
-			<li display="block" ><a href="https://music.apple.com" display="block"><img display="block" class="nav-apple" src="social-logos/apple-music.svg" alt="Apple Music"></a></li>
-			<li display="block" ><a href="https://spotify.com" display="block"><img display="block" class="nav-spotify" src="social-logos/spotify.svg" alt="Spotify"></a></li>
-			<li display="block" ><a href="https://instagram.com" display="block"><img display="block" class="nav-insta" src="social-logos/instagram.svg" alt="Instagram"></a></li>
-		</ul>
+		<a href="#top"><img src="media/rzr1.svg" alt="RZR Logo" class="logo-head"></a>
+
+		<div id="top">
+			<ul class="navbar">
+				<li class="nav-item" ><a display="block" href="index.html" class="wordmark">RZR.FM</a></li>
+				<li display="block" ><a href="https://music.youtube.com" display="block"><img display="block" class="nav-yt-music" src="social-logos/youtube-music.svg" alt="YouTube Music"></a></li>
+				<li display="block" ><a href="https://music.apple.com" display="block"><img display="block" class="nav-apple" src="social-logos/apple-music.svg" alt="Apple Music"></a></li>
+				<li display="block" ><a href="https://spotify.com" display="block"><img display="block" class="nav-spotify" src="social-logos/spotify.svg" alt="Spotify"></a></li>
+				<li display="block" ><a href="https://instagram.com" display="block"><img display="block" class="nav-insta" src="social-logos/instagram.svg" alt="Instagram"></a></li>
+			</ul>
+		</div>
 
 		<div class="hero">
-			<img src="media/nash.jpg" alt="Nashville Skyline" class="hero-image">
+			<img src="media/nash.jpg" alt="Nashville - skyline." class="hero-image">
 			<img src="media/rzr2.svg" alt="RZR Logo" class="hero-overlay">
 			<p class="hero-text">THE CUTTING EDGE OF MUSIC.</p>
 			<p class="hero-subtext">NO AI INVOLVED.</p>
@@ -42,24 +45,59 @@
 			</ul>
 		</div>
 
+		<div id="about" class="about">
+			<img src="media/atl.jpg" alt="Atlanta - brutalist architecture." class="about-img">
+			<h2 class="about-header">ABOUT US.</h2>
+			<p class="about-text">
+				RZR.FM is a playlist group with big dreams of becoming an independent label.
+				Our flagship series, The CUT, features the latest and greatest in underground music, spanning genres from pop and indie to hip-hop and hardcore.
+				<br/>
+				<br/>
+				Formed in October '25, we took over a year to prepare before launching our first project. We really wanted to get things right.
+				<br/>
+				<br/>
+				We love music from all around the world, but are currently based in Music City, USA. We plan on hosting some events here in Nashville eventually, and Atlanta when the time is right.
+			</p>
+		</div>
+
 		<div class="submit" id="submit">
+			<h2 class="submit-header">SEND US A SONG.</h2>
 			<form action="https://formsubmit.co/25ebe766b7cf2fa200deba38334fae4d" method="POST">
-				<input type="text" name="name" placeholder="Artist Name" required>
-				<br>
-				<input type="text" name="email" placeholder="Email" required>
-				<br>
-				<textarea placeholder="Message" class="form-control" name="message" rows="10"></textarea>
-				<br>
-				<input type="link" name="link" placeholder="Link to Song" required>
-				<br>
-				<input type="hidden" name="_next" value="https://rzr.fm">
-				<input type="hidden" name="_subject" value="Form Submission">
-				<input type="hidden" name="_captcha" value="false">
-				<input type="text" name="_honey" style="display:none">
-				<input type="submit" placeholder="Submit">
+				<ul class="submit-form">
+					<li class="submit-form-left">
+						<input type="text" name="name" placeholder="Artist Name" class="submit-artist" required>
+						<input type="text" name="email" placeholder="Email" class="submit-mail" required>
+						<input type="link" name="link" placeholder="Link to Song" class="submit-link" required>
+						<input type="submit" placeholder="Submit" class="submit-button" >
+					</li>
+					<li class="submit-form-right">
+						<textarea placeholder="Message" class="form-control" name="message"></textarea>
+					</li>
+					
+					<input type="hidden" name="_next" value="https://rzr.fm/#submit">
+					<input type="hidden" name="_subject" value="Form Submission">
+					<input type="hidden" name="_captcha" value="false">
+					<input type="text" name="_honey" style="display:none">
+				</ul>
 			</form>
 		</div>
-		
+
+		<div id="bottom" class="bottom">
+			<ul class="bottom-sections">
+				<li class="contact">
+					<p class="info">Questions? Comments?<br/>Wanna join the team?<br/>Contact: <a class="info-link" href="mailto:info@rzr.fm">info@rzr.fm</a></p>
+				</li>
+				<li class="info-streaming">
+					<a class="social-link" href="https://spotify.com">Spotify</a><br/>
+					<a class="social-link" href="https://music.apple.com">Apple Music</a><br/>
+					<a class="social-link" href="https://music.youtube.com">YouTube Music</a>
+				</li>
+				<li class="info-socials">
+					<a class="social-link" href="https://instagram.com">Instagram</a><br/>
+					<a class="social-link" href="https://discord.com">Discord</a>
+				</li>
+			</ul>
+		</div>
 	</body
 
 </html>
