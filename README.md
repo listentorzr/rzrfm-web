@@ -1,2 +1,2 @@
-# RZR FM
+# RZR.FM
 <https://rzr.fm/>
